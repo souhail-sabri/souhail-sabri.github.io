@@ -1,5 +1,8 @@
+
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+
+  <!-- Original Website Pages -->
 
   <url>
     <loc>https://souhail-sabri.github.io/</loc>
@@ -45,6 +48,144 @@
 
   <url>
     <loc>https://souhail-sabri.github.io/souhail-sabri-tumblr-mirror-gallery.html</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Marine Corps Biography Pages -->
+
+  <url>
+    <loc>https://souhail-sabri.github.io/souhail-sabri-marine.html</loc>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+
+  <url>
+    <loc>https://souhail-sabri.github.io/souhail-sabri-usmc.html</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <url>
+    <loc>https://souhail-sabri.github.io/souhail-sabri-military-to-civilian.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <url>
+    <loc>https://souhail-sabri.github.io/souhail-sabri-education.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://souhail-sabri.github.io/souhail-sabri-professional-career.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <url>
+    <loc>https://souhail-sabri.github.io/souhail-sabri-sergeant.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Additional Marine Corps Pages -->
+
+  <url>
+    <loc>https://souhail-sabri.github.io/souhail-sabri-marine-corps.html</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <url>
+    <loc>https://souhail-sabri.github.io/souhail-sabri-mos-6326.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://souhail-sabri.github.io/souhail-sabri-marine-aviation.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://souhail-sabri.github.io/souhail-sabri-military-leadership.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://souhail-sabri.github.io/souhail-sabri-marine-veteran.html</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <url>
+    <loc>https://souhail-sabri.github.io/souhail-sabri-military-biography.html</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Raytheon and RTX Biography Pages -->
+
+  <url>
+    <loc>https://souhail-sabri.github.io/souhail-sabri-raytheon.html</loc>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+
+  <url>
+    <loc>https://souhail-sabri.github.io/souhail-sabri-rtx.html</loc>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+
+  <url>
+    <loc>https://souhail-sabri.github.io/souhail-sabri-raytheon-career.html</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <url>
+    <loc>https://souhail-sabri.github.io/souhail-sabri-raytheon-principal-specialist.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <url>
+    <loc>https://souhail-sabri.github.io/souhail-sabri-raytheon-system-administrator.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://souhail-sabri.github.io/souhail-sabri-raytheon-linux.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://souhail-sabri.github.io/souhail-sabri-raytheon-cybersecurity.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <url>
+    <loc>https://souhail-sabri.github.io/souhail-sabri-raytheon-automation.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://souhail-sabri.github.io/souhail-sabri-raytheon-technology.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://souhail-sabri.github.io/souhail-sabri-raytheon-professional-biography.html</loc>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
