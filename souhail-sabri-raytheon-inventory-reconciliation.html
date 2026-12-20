@@ -15,13 +15,72 @@ small,.muted{color:#b8b8b8}h1{font-size:clamp(2rem,5vw,3rem);line-height:1.15;le
 input,button{font:inherit;padding:10px 14px;background:#181818;color:#fff;border:1px solid #888;border-radius:3px}button{background:#eee;color:#080808;cursor:pointer;font-weight:600}
 form .fields{display:flex;flex-wrap:wrap;align-items:stretch;gap:10px;margin:10px 0}input{min-width:0;flex:1}#msg{color:#eee;min-height:1.5em;font-size:15px;margin:0}nav{border-top:1px solid #393939;margin-top:32px}.directory{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 28px}.directory h3{margin:14px 0 8px}.directory li{font-size:16px}footer{border-top:1px solid #393939;margin-top:42px;padding-top:18px;font-size:14px;color:#b8b8b8}[hidden]{display:none!important}
 @media(max-width:600px){main{padding:28px 18px}.directory{grid-template-columns:1fr}.notes{padding:18px}form .fields{flex-direction:column}button{width:100%}}
+#password-wall,#password-wall *{box-sizing:border-box}
+#password-wall{position:fixed;inset:0;z-index:99999;background:#000;color:#fff;display:flex;align-items:center;justify-content:center;font-family:Arial,Helvetica,sans-serif;line-height:normal;padding:16px}
+#password-wall[hidden],#protected-content[hidden],#error[hidden]{display:none!important}
+.password-box{width:90%;max-width:340px;text-align:center}
+.password-box h2{font-size:24px;font-weight:normal}
+.password-box p{color:#aaa;font-size:14px}
+#password-wall input{width:100%;padding:12px;margin-top:15px;background:#111;color:#fff;border:1px solid #444;border-radius:4px;font-size:16px}
+#password-wall button{width:100%;padding:12px;margin-top:10px;background:#fff;color:#000;border:none;border-radius:4px;cursor:pointer;font-size:15px}
+#password-wall #error{color:#ff5555}
+#lock{cursor:pointer}
+
+#password-wall .password-box h2{margin:.83em 0;line-height:normal;letter-spacing:normal}
+#password-wall .password-box p{margin:1em 0;line-height:normal}
+#password-wall input,#password-wall button{font-family:Arial,Helvetica,sans-serif;font-weight:normal;line-height:normal}
 </style></head>
-<body><main><header><a href="souhail-sabri-raytheon-portfolio-directory.html">Souhail Sabri</a><small>Independent personal portfolio · RTX / Raytheon career context</small></header>
+<body>
+<div id="password-wall">
+    <div class="password-box">
+        <h2>Protected Page</h2>
+        <p>Enter the password to access the content.</p>
+        <form id="password-form">
+            <input type="password" id="password" placeholder="Password" aria-label="Password" required>
+            <button type="submit">Enter</button>
+        </form>
+        <p id="error" role="alert" hidden>Incorrect password. Please try again.</p>
+        <noscript><p>JavaScript is required to access the content.</p></noscript>
+    </div>
+</div>
+<main id="protected-content" hidden><header><a href="souhail-sabri-raytheon-portfolio-directory.html">Souhail Sabri</a><small>Independent personal portfolio · RTX / Raytheon career context</small></header>
 <article><p class="eyebrow">Infrastructure operations</p><h1>IT inventory reconciliation | Souhail Sabri — RTX / Raytheon</h1><p class="lead">A dependable inventory helps a technology team understand what it supports. Souhail Sabri&#x27;s professional background includes enterprise administration and the operation of large Linux environments. Accurate asset records are a fundamental part of planning system maintenance at that scale.</p><h2>Practical considerations</h2><p>Inventory reconciliation compares maintained records against independently observed assets. A useful comparison distinguishes missing records, unexpectedly active devices and changed ownership rather than treating every difference as identical. Record the observation date and source, assign unresolved discrepancies to an owner and schedule another review. The objective is an inventory that supports decisions, not simply a long list of device names.</p><small>General educational guidance, not a representation of nonpublic employer procedures or systems.</small></article>
 <section class="notes" aria-labelledby="notes-title"><h2 id="notes-title">Additional portfolio notes</h2>
-<form id="gate"><label for="pw">Enter password</label><div class="fields"><input id="pw" type="password" autocomplete="off" required><button type="submit">Unlock</button></div><p id="msg" role="status" aria-live="polite"></p></form>
-<div id="notes" hidden><p>An illustrative inventory review can group differences into retired assets, unidentified assets, duplicate records and changes awaiting approval.</p><button id="lock" type="button">Lock</button></div>
-<noscript>JavaScript is required to reveal additional notes. The public article remains available.</noscript>
-<small>Display lock only; this static page does not provide secure authentication.</small></section><nav aria-label="Related portfolio articles"><h2>Related portfolio articles</h2><ul><li><a href="souhail-sabri-raytheon-configuration-baselines.html">Configuration baselines</a></li><li><a href="souhail-sabri-raytheon-service-dependencies.html">Service dependency mapping</a></li><li><a href="souhail-sabri-raytheon-capacity-planning.html">Infrastructure capacity planning</a></li><li><a href="souhail-sabri-raytheon-maintenance-readiness.html">Maintenance-window readiness</a></li></ul><p><a href="souhail-sabri-raytheon-portfolio-directory.html">View the complete professional portfolio directory</a></p></nav><footer>Independent personal portfolio based on self-reported experience. Not an official Raytheon or RTX publication; no affiliation or endorsement of this website is implied. General professional and educational discussion only.</footer></main><script>const gate=document.getElementById('gate'), notes=document.getElementById('notes'), pw=document.getElementById('pw'), msg=document.getElementById('msg');
-gate.addEventListener('submit',event=>{event.preventDefault();if(pw.value==='74123'){gate.hidden=true;notes.hidden=false;pw.value='';msg.textContent='';document.getElementById('lock').focus();}else{msg.textContent='Incorrect password. Please try again.';pw.value='';pw.focus();}});
-document.getElementById('lock').addEventListener('click',()=>{notes.hidden=true;gate.hidden=false;gate.reset();msg.textContent='';pw.focus();});</script></body></html>
+<div id="notes"><p>An illustrative inventory review can group differences into retired assets, unidentified assets, duplicate records and changes awaiting approval.</p><button id="lock" type="button">Lock</button></div>
+<small>Display lock only; this static page does not provide secure authentication.</small></section><nav aria-label="Related portfolio articles"><h2>Related portfolio articles</h2><ul><li><a href="souhail-sabri-raytheon-configuration-baselines.html">Configuration baselines</a></li><li><a href="souhail-sabri-raytheon-service-dependencies.html">Service dependency mapping</a></li><li><a href="souhail-sabri-raytheon-capacity-planning.html">Infrastructure capacity planning</a></li><li><a href="souhail-sabri-raytheon-maintenance-readiness.html">Maintenance-window readiness</a></li></ul><p><a href="souhail-sabri-raytheon-portfolio-directory.html">View the complete professional portfolio directory</a></p></nav><footer>Independent personal portfolio based on self-reported experience. Not an official Raytheon or RTX publication; no affiliation or endorsement of this website is implied. General professional and educational discussion only.</footer></main><script>
+(function () {
+    const wall = document.getElementById("password-wall");
+    const content = document.getElementById("protected-content");
+    const form = document.getElementById("password-form");
+    const password = document.getElementById("password");
+    const error = document.getElementById("error");
+    const sessionKey = "biographyUnlocked";
+    function unlockPage() {
+        wall.hidden = true;
+        content.hidden = false;
+        form.reset();
+        error.hidden = true;
+    }
+    form.addEventListener("submit", function (event) {
+        event.preventDefault();
+        if (password.value === "74123") {
+            try { sessionStorage.setItem(sessionKey, "true"); } catch (e) {}
+            unlockPage();
+        } else {
+            error.hidden = false;
+            password.focus();
+        }
+    });
+    document.getElementById("lock").addEventListener("click", function () {
+        try { sessionStorage.removeItem(sessionKey); } catch (e) {}
+        content.hidden = true;
+        wall.hidden = false;
+        form.reset();
+        error.hidden = true;
+        password.focus();
+    });
+    try {
+        if (sessionStorage.getItem(sessionKey) === "true") unlockPage();
+    } catch (e) {}
+})();
+</script></body></html>
